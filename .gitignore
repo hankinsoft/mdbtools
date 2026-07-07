@@ -17,6 +17,7 @@ m4/
 config.log
 config.status
 configure
+/configure~
 Makefile.in
 Makefile
 doc/*.1
@@ -26,6 +27,8 @@ include/mdbtools.h
 libmdb.pc
 libmdbsql.pc
 libtool
+mdbtools-*.tar.gz
+mdbtools-*.zip
 src/extras/mdb-hexdump
 src/odbc/unittest
 src/sql/lexer.c
@@ -52,9 +55,10 @@ src/util/prkkd
 src/util/prole
 src/util/prtable
 src/util/updrow
-
+/test/
+/.vscode/
 ## apidocs docs related
 public/
 .sass-cache/
+*.css.map
 temp-man-pages/
-
