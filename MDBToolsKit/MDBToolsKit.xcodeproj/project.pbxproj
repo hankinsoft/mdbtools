@@ -286,6 +286,13 @@
 					"DEBUG=1",
 					"$(inherited)",
 					"HAVE_REALLOCF=1",
+					"HAVE_ICONV=1",
+					"ICONV_CONST=",
+					"HAVE_FMEMOPEN=1",
+					"HAVE_VASPRINTF=1",
+					"HAVE_WCSTOMBS_L=1",
+					"_DARWIN_C_SOURCE=1",
+					"TLS=_Thread_local",
 				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
@@ -343,7 +350,17 @@
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = "HAVE_REALLOCF=1";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"HAVE_REALLOCF=1",
+					"HAVE_ICONV=1",
+					"ICONV_CONST=",
+					"HAVE_FMEMOPEN=1",
+					"HAVE_VASPRINTF=1",
+					"HAVE_WCSTOMBS_L=1",
+					"_DARWIN_C_SOURCE=1",
+					"TLS=_Thread_local",
+				);
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
 				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
 				GCC_WARN_UNDECLARED_SELECTOR = YES;
@@ -381,6 +398,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				OTHER_LDFLAGS = "-liconv";
 				PRODUCT_BUNDLE_IDENTIFIER = com.hankinsoft.MDBToolsKit;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
@@ -413,6 +431,7 @@
 					"@executable_path/../Frameworks",
 					"@loader_path/Frameworks",
 				);
+				OTHER_LDFLAGS = "-liconv";
 				PRODUCT_BUNDLE_IDENTIFIER = com.hankinsoft.MDBToolsKit;
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
